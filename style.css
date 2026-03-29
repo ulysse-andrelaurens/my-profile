@@ -1,0 +1,100 @@
+/* --- Styles Généraux --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cce0ff;
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: Helvetica, sans-serif;
+    color: #0077cc;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 28px; }
+
+p { margin-bottom: 20px; }
+
+a {
+    color: #0077cc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #FF530D;
+    text-decoration: underline;
+}
+
+/* --- Mise en page (Layout) --- */
+.container {
+    width: 700px;
+    margin: 40px auto;
+}
+
+.card-white {
+    background: white;
+    padding: 30px;
+    margin: 20px 0;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- Composants --- */
+.img-circle {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.btn-blue {
+    background-color: #0077cc;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btn-blue:hover {
+    background-color: #FF530D;
+    color: white;
+    text-decoration: none;
+}
+
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-inline > li {
+    display: inline;
+    padding: 0 15px;
+}
+
+/* --- Responsivité --- */
+@media (max-width: 760px) {
+    .container { width: 90%; }
+}
+
+@media (max-width: 540px) {
+    .container { width: 300px; }
+    h1 { font-size: 28px; }
+    .list-inline > li {
+        display: block;
+        padding: 10px 0;
+    }
+}
